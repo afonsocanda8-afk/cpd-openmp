@@ -1,0 +1,16 @@
+=== 1 THREADS ===
+Pixel de controlo: 138.00
+TEMPO,lab01_simd,1,19.797
+TEMPO,lab01_collapse,1,19.624
+=== 2 THREADS ===
+Pixel de controlo: 138.00
+TEMPO,lab01_simd,2,15.883
+TEMPO,lab01_collapse,2,15.796
+=== 4 THREADS ===
+Pixel de controlo: 138.00
+TEMPO,lab01_simd,4,8.891
+TEMPO,lab01_collapse,4,8.760
+=== 8 THREADS ===
+Pixel de controlo: 138.00
+TEMPO,lab01_simd,8,5.767
+TEMPO,lab01_collapse,8,5.461
