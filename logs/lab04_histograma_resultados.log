@@ -1,0 +1,12 @@
+=== 1 THREADS ===
+Bin 0: 117188 | Total: 30000000 (esperado 30000000)
+TEMPO,lab04,1,31.700
+=== 2 THREADS ===
+Bin 0: 117188 | Total: 30000000 (esperado 30000000)
+TEMPO,lab04,2,28.558
+=== 4 THREADS ===
+Bin 0: 117188 | Total: 30000000 (esperado 30000000)
+TEMPO,lab04,4,15.179
+=== 8 THREADS ===
+Bin 0: 117188 | Total: 30000000 (esperado 30000000)
+TEMPO,lab04,8,7.160
