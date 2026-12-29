@@ -10,7 +10,7 @@ bool eh_primo(int n) {
     return true;
 }
 int main() {
-    const int LIMITE = 1O SEU NUMERO;
+    const int LIMITE = 1000000;
     int total;
     double t = medir([&] {
         total = 0;

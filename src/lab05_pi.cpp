@@ -2,7 +2,7 @@
 // Lab 5: integracao numerica de pi. Threads definidas por OMP_NUM_THREADS.
 #include "comum.h"
 int main() {
-    const long long N = 2O SEU NUMERO00LL;
+    const long long N = 200000000LL;
     const double passo = 1.0 / N;
     double soma;
     double t = medir([&] {

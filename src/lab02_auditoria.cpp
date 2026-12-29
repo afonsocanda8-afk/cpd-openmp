@@ -5,7 +5,7 @@
 #include <limits>
 #include "comum.h"
 int main() {
-    const size_t N = 5O SEU NUMERO0;
+    const size_t N = 50000000;
     std::vector<double> tx(N);
     for (size_t i = 0; i < N; ++i) tx[i] = 1500.0 + (i % 10000) * 3.5;
     double soma, soma_q, v_min, v_max;

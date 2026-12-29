@@ -3,7 +3,7 @@
 #include <vector>
 #include "comum.h"
 int main() {
-    const size_t N = 3O SEU NUMERO0;
+    const size_t N = 30000000;
     std::vector<int> leituras(N);
     for (size_t i = 0; i < N; ++i) leituras[i] = (i * 37) % 256;
     int hist_global[256];
