@@ -1,0 +1,6 @@
+CPU(s):                                  8
+On-line CPU(s) list:                     0-7
+Model name:                              Common KVM processor
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+NUMA node0 CPU(s):                       0-7
