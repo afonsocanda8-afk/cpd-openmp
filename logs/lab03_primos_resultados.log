@@ -1,0 +1,36 @@
+=== 1 THREADS | static ===
+Primos: 78498
+TEMPO,lab03_static,1,193.913
+=== 1 THREADS | dynamic,64 ===
+Primos: 78498
+TEMPO,lab03_dynamic_64,1,191.264
+=== 1 THREADS | guided ===
+Primos: 78498
+TEMPO,lab03_guided,1,192.600
+=== 2 THREADS | static ===
+Primos: 78498
+TEMPO,lab03_static,2,192.657
+=== 2 THREADS | dynamic,64 ===
+Primos: 78498
+TEMPO,lab03_dynamic_64,2,121.768
+=== 2 THREADS | guided ===
+Primos: 78498
+TEMPO,lab03_guided,2,113.186
+=== 4 THREADS | static ===
+Primos: 78498
+TEMPO,lab03_static,4,145.149
+=== 4 THREADS | dynamic,64 ===
+Primos: 78498
+TEMPO,lab03_dynamic_64,4,60.703
+=== 4 THREADS | guided ===
+Primos: 78498
+TEMPO,lab03_guided,4,60.141
+=== 8 THREADS | static ===
+Primos: 78498
+TEMPO,lab03_static,8,71.690
+=== 8 THREADS | dynamic,64 ===
+Primos: 78498
+TEMPO,lab03_dynamic_64,8,32.683
+=== 8 THREADS | guided ===
+Primos: 78498
+TEMPO,lab03_guided,8,30.162
