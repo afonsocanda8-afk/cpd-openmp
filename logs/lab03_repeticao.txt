@@ -1,0 +1,6 @@
+Primos: 78498
+TEMPO,lab03_static,2,149.262
+Primos: 78498
+TEMPO,lab03_static,2,149.371
+Primos: 78498
+TEMPO,lab03_static,2,149.417
